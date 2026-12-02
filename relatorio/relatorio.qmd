@@ -1,0 +1,464 @@
+---
+title: "Desempenho dos países nos Jogos Olímpicos de Inverno de Milão-Cortina 2026"
+subtitle: "CE302 — Elementos de Programação para Estatística"
+author:
+  - name: "Guilherme Macanhan"
+    affiliation: "Departamento de Estatística, UFPR"
+  - name: "Nicolas Kohler"
+    affiliation: "Departamento de Estatística, UFPR"
+  - name: "Anthony Bittencourt"
+    affiliation: "Departamento de Estatística, UFPR"
+  - name: "Rafael Lelinks"
+    affiliation: "Departamento de Estatística, UFPR"
+  - name: "Gabriel Carvalho"
+    affiliation: "Departamento de Estatística, UFPR"
+date: today
+date-format: "DD/MM/YYYY"
+lang: pt
+format:
+  html:
+    toc: true
+    toc-title: "Sumário"
+    toc-depth: 3
+    number-sections: true
+    theme: cosmo
+    code-fold: true
+    code-summary: "Ver código"
+    fig-cap-location: bottom
+    tbl-cap-location: top
+    embed-resources: true
+bibliography: referencias.bib
+csl: https://raw.githubusercontent.com/citation-style-language/styles/master/associacao-brasileira-de-normas-tecnicas.csl
+execute:
+  echo: true
+  warning: false
+  message: false
+  cache: false
+---
+
+```{r}
+#| label: setup
+#| include: false
+
+library(tidyverse)
+library(knitr)
+library(scales)
+library(ggrepel)
+
+theme_set(theme_minimal(base_size = 12) + theme(legend.position = "bottom"))
+options(OutDec = ",")
+set.seed(2026)
+```
+
+# Introdução {#sec-intro}
+
+Os Jogos Olímpicos de Inverno de Milão-Cortina 2026 aconteceram na Itália entre 6 e 22 de fevereiro de 2026. Foram 116 eventos em 16 disciplinas, e essa edição teve a estreia do esqui de montanha [@wiki2026medalhas].
+
+O quadro de medalhas é a forma mais comum de comparar os países, mas ele só mostra uma contagem. Ele não mostra, por exemplo, se as medalhas ficaram com poucos países, se a posição de um país muda quando usamos outro critério de ordenação ou se os países ganham medalhas em muitos esportes ou só em alguns. Estudos sobre desempenho olímpico costumam relacionar o número de medalhas com fatores econômicos e populacionais [@bernard2004] e, nos Jogos de Inverno, também com clima e geografia [@johnson2004]. Neste trabalho olhamos apenas para os resultados de cada evento.
+
+O objetivo geral é analisar como as medalhas de Milão-Cortina 2026 se distribuíram entre os países. Os objetivos específicos são:
+
+- medir a concentração das medalhas entre os países;
+- verificar se o ranking muda quando trocamos o critério de ordenação;
+- testar se a proporção de ouros de cada país é diferente da proporção geral (modelo binomial);
+- verificar se o total de medalhas por país segue uma distribuição de Poisson;
+- descrever a especialização dos países por disciplina e a relação entre tipo de esporte e continente.
+
+O relatório está organizado da seguinte forma: a @sec-metodos descreve os dados e os métodos; a @sec-resultados apresenta os resultados; e a @sec-conclusao resume os principais achados.
+
+# Materiais e Métodos {#sec-metodos}
+
+## Conjunto de Dados
+
+Os dados são do banco *The 2026 Winter Olympics*, publicado na semana 6 do TidyTuesday 2026 [@tidytuesday2026]. Os resultados foram conferidos com o Olympedia [@olympedia2026] e com o quadro de medalhas oficial publicado na Wikipédia [@wiki2026medalhas]. São três arquivos CSV:
+
+- `eventos_2026.csv`: uma linha por evento, com os países que ganharam ouro, prata e bronze;
+- `medalhas_2026.csv`: uma linha para cada medalha ganha por um país;
+- `paises_2026.csv`: uma linha por país medalhista, com continente e total de medalhas.
+
+```{r}
+#| label: carrega-dados
+
+paises   <- read_csv("../dados/paises_2026.csv")
+eventos  <- read_csv("../dados/eventos_2026.csv")
+medalhas <- read_csv("../dados/medalhas_2026.csv")
+
+glimpse(eventos)
+```
+
+As principais variáveis estão na @tbl-dicionario.
+
+```{r}
+#| label: tbl-dicionario
+#| tbl-cap: "Dicionário de dados."
+
+dicionario <- tribble(
+  ~Variável, ~Arquivo, ~Descrição,
+  "id_evento", "eventos, medalhas", "Número do evento (1 a 116)",
+  "disciplina_pt", "eventos, medalhas", "Disciplina (16 categorias)",
+  "grupo", "eventos, medalhas", "Neve, Patinação, Trenós ou Equipe no gelo",
+  "genero", "eventos, medalhas", "Masculino, Feminino ou Misto",
+  "modalidade", "eventos, medalhas", "Individual ou Equipe/Dupla",
+  "medalha", "medalhas", "ouro, prata ou bronze",
+  "noc", "medalhas, paises", "Sigla do país (padrão do COI)",
+  "continente", "paises", "Continente do país",
+  "ouro, prata, bronze, total", "paises", "Medalhas do país no quadro oficial",
+  "ranking_oficial", "paises", "Posição no quadro oficial"
+)
+kable(dicionario)
+```
+
+## Pré-processamento
+
+Os Atletas Individuais Neutros (AIN) ganharam uma prata, mas não entram no quadro oficial do COI. Por isso eles foram retirados das análises por país. Também conferimos se a soma das medalhas por evento bate com o quadro oficial.
+
+```{r}
+#| label: preprocessamento
+
+oficial  <- paises   |> filter(oficial_coi == 1)
+med_ofic <- medalhas |> filter(noc != "AIN")
+
+# confere se a soma por evento bate com o quadro oficial
+conferencia <- med_ofic |>
+  count(noc, medalha) |>
+  pivot_wider(names_from = medalha, values_from = n, values_fill = 0) |>
+  left_join(oficial, by = "noc", suffix = c("_soma", ""))
+
+all(conferencia$ouro == conferencia$ouro_soma &
+    conferencia$prata == conferencia$prata_soma &
+    conferencia$bronze == conferencia$bronze_soma)
+
+n_paises <- nrow(oficial)
+tot_med  <- sum(oficial$total)
+```
+
+Ficaram `r n_paises` países e `r tot_med` medalhas. Alguns detalhes dos dados:
+
+- houve empates em três eventos (dois com prata dividida e um com bronze dividido). Por isso foram `r sum(oficial$ouro)` ouros, `r sum(oficial$prata)` pratas e `r sum(oficial$bronze)` bronzes;
+- em provas por equipe, cada país conta uma medalha, não importa o número de atletas;
+- os grupos de esportes (Neve, Patinação, Trenós e Equipe no gelo) foram criados pelo grupo para juntar disciplinas parecidas.
+
+## Técnicas Estatísticas
+
+As análises feitas foram:
+
+1. **Concentração**: índice de Gini [@cowell2011], índice de Herfindahl-Hirschman, $HHI = \sum_i s_i^2$, em que $s_i$ é a fração das medalhas do país $i$ [@hirschman1964], e a participação dos cinco primeiros. O intervalo de confiança do Gini foi obtido por *bootstrap* [@efron1979], sorteando os 116 eventos com reposição 2000 vezes;
+2. **Rankings**: comparação entre o critério oficial (ouros, depois pratas e bronzes), o total de medalhas e uma pontuação 3-2-1, usando as correlações de Spearman e Kendall;
+3. **Modelo binomial**: para cada país com pelo menos 10 medalhas, $X_i \sim \text{Bin}(n_i, p_0)$, em que $X_i$ é o número de ouros, $n_i$ o total de medalhas e $p_0$ a proporção geral de ouros. Usamos o teste binomial exato com intervalos de Clopper-Pearson [@clopper1934] e correção de Holm [@holm1979];
+4. **Modelo de Poisson**: na Poisson a média e a variância são iguais [@bussab2017; @magalhaes2011]. Usamos o índice de dispersão $s^2/\bar{y}$ e o teste $D = (n-1)s^2/\bar{y}$, que segue $\chi^2_{n-1}$ se o modelo estiver certo;
+5. **Especialização**: fração das medalhas na disciplina principal e entropia normalizada, $H = -\sum_j p_j \ln p_j / \ln 16$. A relação entre grupo de esportes e continente foi testada com qui-quadrado e medida pelo V de Cramér [@cramer1946].
+
+Usamos nível de significância de 5%. As análises foram feitas no R [@rcore] com os pacotes `tidyverse` [@wickham2019] e `ggplot2` [@wickham2016].
+
+# Resultados e Discussão {#sec-resultados}
+
+## Quadro de medalhas
+
+```{r}
+#| label: panorama
+
+noruega <- oficial |> filter(noc == "NOR")
+```
+
+Das `r tot_med` medalhas, `r noruega$total` ficaram com a Noruega, que liderou o quadro com `r noruega$ouro` ouros (`r round(100 * noruega$total / tot_med, 1)`% de todas as medalhas). Dos `r n_paises` países medalhistas, `r sum(oficial$ouro > 0)` ganharam pelo menos um ouro. A @tbl-top10 mostra os dez primeiros e a @fig-barras mostra os 15 países com mais medalhas.
+
+```{r}
+#| label: tbl-top10
+#| tbl-cap: "Dez primeiros colocados no quadro oficial."
+
+oficial |>
+  arrange(ranking_oficial) |>
+  head(10) |>
+  select(Posição = ranking_oficial, País = pais, Ouro = ouro,
+         Prata = prata, Bronze = bronze, Total = total) |>
+  kable()
+```
+
+```{r}
+#| label: fig-barras
+#| fig-cap: "Medalhas por tipo dos 15 países com mais medalhas."
+#| fig-height: 5
+
+top15 <- oficial |> arrange(desc(total), desc(ouro)) |> head(15)
+
+top15 |>
+  select(pais, ouro, prata, bronze) |>
+  pivot_longer(-pais, names_to = "medalha", values_to = "n") |>
+  mutate(pais = factor(pais, levels = rev(top15$pais)),
+         medalha = factor(medalha, levels = c("bronze", "prata", "ouro"))) |>
+  ggplot(aes(n, pais, fill = medalha)) +
+  geom_col() +
+  scale_fill_manual(values = c(ouro = "#D4AF37", prata = "#A8A9AD", bronze = "#B0713B")) +
+  labs(x = "Número de medalhas", y = NULL, fill = NULL)
+```
+
+## Concentração das medalhas
+
+```{r}
+#| label: concentracao
+
+gini <- function(x) {
+  x <- sort(x)
+  n <- length(x)
+  2 * sum(x * 1:n) / (n * sum(x)) - (n + 1) / n
+}
+
+y    <- oficial$total
+G    <- gini(y)
+HHI  <- sum((y / sum(y))^2)
+top5 <- sum(sort(y, decreasing = TRUE)[1:5]) / sum(y)
+
+# bootstrap: sorteia os eventos com reposição e recalcula o Gini
+tab_eventos <- med_ofic |>
+  count(id_evento, noc) |>
+  pivot_wider(names_from = noc, values_from = n, values_fill = 0)
+mat <- as.matrix(tab_eventos[, -1])
+
+G_boot <- replicate(2000, {
+  amostra <- mat[sample(nrow(mat), replace = TRUE), ]
+  soma <- colSums(amostra)
+  gini(soma[soma > 0])
+})
+ic_G <- quantile(G_boot, c(0.025, 0.975))
+```
+
+O índice de Gini do total de medalhas foi de `r round(G, 3)`, com intervalo de confiança de 95% entre `r round(ic_G[1], 3)` e `r round(ic_G[2], 3)`. Os cinco primeiros países ficaram com `r round(100 * top5, 1)`% das medalhas e o HHI foi de `r round(HHI, 3)`. Pela curva de Lorenz (@fig-lorenz), a metade dos países com menos medalhas ficou com só `r round(100 * sum(sort(y)[1:floor(n_paises / 2)]) / sum(y), 1)`% do total.
+
+Esses valores consideram só os países que ganharam alguma medalha. Como mais de 60 países participaram sem ganhar nenhuma [@wiki2026medalhas], a concentração real é ainda maior.
+
+```{r}
+#| label: fig-lorenz
+#| fig-cap: "Curva de Lorenz do total de medalhas entre os países medalhistas."
+#| fig-height: 4
+
+lorenz <- tibble(
+  p = (0:length(y)) / length(y),
+  L = c(0, cumsum(sort(y))) / sum(y)
+)
+
+ggplot(lorenz, aes(p, L)) +
+  geom_abline(linetype = 2, colour = "grey50") +
+  geom_line(linewidth = 1, colour = "#1f4e79") +
+  geom_point(colour = "#1f4e79") +
+  scale_x_continuous(labels = percent) +
+  scale_y_continuous(labels = percent) +
+  labs(x = "Proporção acumulada de países", y = "Proporção acumulada de medalhas")
+```
+
+## Rankings por critérios diferentes
+
+```{r}
+#| label: ranking
+
+rk <- oficial |>
+  mutate(pontos     = 3 * ouro + 2 * prata + bronze,
+         pos_ouro   = rank(-(ouro * 1e6 + prata * 1e3 + bronze), ties.method = "min"),
+         pos_total  = rank(-total, ties.method = "min"),
+         pos_pontos = rank(-pontos, ties.method = "min"))
+
+rho <- cor(rk$pos_ouro, rk$pos_total, method = "spearman")
+tau <- cor(rk$pos_ouro, rk$pos_total, method = "kendall")
+```
+
+O ranking oficial (por ouros) e o ranking pelo total de medalhas são bem parecidos: Spearman = `r round(rho, 3)` e Kendall = `r round(tau, 3)`. Mesmo assim, alguns países mudam bastante de posição (@tbl-rank e @fig-rank). O Japão é 10º no critério oficial, mas sobe para 5º pelo total de medalhas, porque ganhou muitas pratas e bronzes. Canadá e Suíça também sobem. Já os Países Baixos caem do 3º para o 9º lugar, porque metade das suas medalhas foi de ouro. Ou seja, o critério do COI favorece quem ganha muitos ouros, mesmo com poucas medalhas no total.
+
+```{r}
+#| label: tbl-rank
+#| tbl-cap: "Posição dos 12 primeiros países em três critérios."
+
+rk |>
+  filter(pos_ouro <= 12) |>
+  arrange(pos_ouro) |>
+  select(País = pais, Ouro = ouro, Prata = prata, Bronze = bronze,
+         `Pos. oficial` = pos_ouro, `Pos. total` = pos_total, `Pos. 3-2-1` = pos_pontos) |>
+  kable()
+```
+
+```{r}
+#| label: fig-rank
+#| fig-cap: "Posição no critério oficial e no total de medalhas (países com pelo menos 10 medalhas)."
+#| fig-height: 4.5
+
+rk |>
+  filter(total >= 10) |>
+  ggplot(aes(pos_ouro, pos_total, label = pais)) +
+  geom_abline(linetype = 2, colour = "grey50") +
+  geom_point(size = 2, colour = "#1f4e79") +
+  geom_text_repel(size = 3) +
+  scale_x_reverse() +
+  scale_y_reverse() +
+  labs(x = "Posição no critério oficial", y = "Posição pelo total de medalhas")
+```
+
+## Proporção de ouros: modelo binomial
+
+```{r}
+#| label: binomial
+
+p0 <- sum(oficial$ouro) / sum(oficial$total)
+grandes <- oficial |> filter(total >= 10)
+
+resultados <- map2_dfr(grandes$ouro, grandes$total, function(x, n) {
+  teste <- binom.test(x, n, p = p0)
+  tibble(prop = x / n, li = teste$conf.int[1], ls = teste$conf.int[2], p = teste$p.value)
+})
+resultados <- bind_cols(select(grandes, pais, ouro, total), resultados) |>
+  mutate(p_holm = p.adjust(p, method = "holm"))
+
+menor_p <- resultados |> arrange(p) |> head(1)
+```
+
+No total, `r round(100 * p0, 1)`% das medalhas foram de ouro. Testamos os `r nrow(grandes)` países com pelo menos 10 medalhas (@fig-ouros). Depois da correção de Holm, nenhum país teve proporção de ouros diferente da proporção geral. O menor p-valor foi o dos `r menor_p$pais` (`r menor_p$ouro` ouros em `r menor_p$total` medalhas, p = `r round(menor_p$p, 3)`), que mesmo antes da correção não foi significativo.
+
+Isso não quer dizer que todos os países têm a mesma chance de transformar pódio em ouro. Com 10 a 41 medalhas por país, os intervalos de confiança ficam largos e o teste tem pouco poder. O que dá para dizer é que os dados não mostram diferença.
+
+```{r}
+#| label: fig-ouros
+#| fig-cap: "Proporção de ouros entre as medalhas de cada país, com IC de 95%. A linha tracejada é a proporção geral."
+#| fig-height: 4.5
+
+resultados |>
+  mutate(pais = reorder(pais, prop)) |>
+  ggplot(aes(prop, pais)) +
+  geom_vline(xintercept = p0, linetype = 2, colour = "grey40") +
+  geom_pointrange(aes(xmin = li, xmax = ls), colour = "#1f4e79") +
+  scale_x_continuous(labels = percent, limits = c(0, 1)) +
+  labs(x = "Proporção de ouros", y = NULL)
+```
+
+## Total de medalhas por país: modelo de Poisson
+
+```{r}
+#| label: poisson
+
+n_p    <- length(y)
+media  <- mean(y)
+vari   <- var(y)
+D      <- (n_p - 1) * vari / media
+p_disp <- pchisq(D, df = n_p - 1, lower.tail = FALSE)
+
+# observado x esperado, com a Poisson truncada no zero
+# (só entram países com pelo menos 1 medalha)
+cortes <- c(0, 5, 10, 15, 20, 30, 45)
+faixas <- paste0(head(cortes, -1) + 1, "-", tail(cortes, -1))
+obs <- as.vector(table(cut(y, cortes, labels = faixas)))
+esp <- n_p * (ppois(tail(cortes, -1), media) - ppois(head(cortes, -1), media)) /
+  (1 - dpois(0, media))
+comparacao <- tibble(faixa = factor(faixas, levels = faixas), Observado = obs, Esperado = esp)
+```
+
+Se o total de medalhas seguisse uma Poisson, a média e a variância seriam parecidas. A média foi de `r round(media, 2)` medalhas e a variância de `r round(vari, 2)`, cerca de `r round(vari / media, 1)` vezes a média. O teste de dispersão deu $D$ = `r round(D, 1)` com `r n_p - 1` graus de liberdade (p < 0,001), então o modelo de Poisson é rejeitado.
+
+A @fig-poisson mostra o porquê: tem muito mais países com poucas medalhas (1 a 5) e com muitas medalhas (mais de 20) do que o modelo espera, e poucos países no meio. Isso faz sentido, porque a Poisson supõe que todos os países têm a mesma taxa de medalhas, e na prática alguns países são muito mais fortes nos esportes de inverno. Um modelo como a binomial negativa seria mais adequado, mas não foi usado neste trabalho.
+
+```{r}
+#| label: fig-poisson
+#| fig-cap: "Número de países por faixa de medalhas: observado (barras) e esperado pela Poisson (pontos)."
+#| fig-height: 4
+
+ggplot(comparacao, aes(faixa)) +
+  geom_col(aes(y = Observado), fill = "#1f4e79") +
+  geom_point(aes(y = Esperado), colour = "#c0392b", size = 3) +
+  geom_line(aes(y = Esperado, group = 1), colour = "#c0392b") +
+  labs(x = "Total de medalhas do país", y = "Número de países")
+```
+
+## Especialização e continente
+
+```{r}
+#| label: especializacao
+
+med_pais <- med_ofic |> left_join(select(paises, noc, pais, continente), by = "noc")
+
+espec <- med_pais |>
+  count(pais, disciplina_pt) |>
+  group_by(pais) |>
+  summarise(total = sum(n),
+            principal = disciplina_pt[which.max(n)],
+            frac_principal = max(n) / sum(n),
+            H = -sum((n / sum(n)) * log(n / sum(n))) / log(16)) |>
+  filter(total >= 10) |>
+  arrange(desc(frac_principal))
+```
+
+A @tbl-espec mostra a especialização dos países com pelo menos 10 medalhas. A Coreia do Sul foi o país mais concentrado, com `r round(100 * espec$frac_principal[1], 1)`% das medalhas em `r espec$principal[1]`. Os Países Baixos vêm logo depois, com 13 das suas 20 medalhas na patinação de velocidade e as outras 7 na pista curta. Do outro lado, Estados Unidos e Itália foram os mais diversificados, com entropia perto de 0,8 (0 seria tudo em uma disciplina e 1 seria tudo dividido igualmente). A @fig-heat mostra as medalhas por disciplina dos dez países com mais medalhas.
+
+```{r}
+#| label: tbl-espec
+#| tbl-cap: "Especialização dos países com pelo menos 10 medalhas."
+
+espec |>
+  mutate(frac_principal = round(100 * frac_principal, 1), H = round(H, 2)) |>
+  select(País = pais, Medalhas = total, `Disciplina principal` = principal,
+         `% na principal` = frac_principal, Entropia = H) |>
+  kable()
+```
+
+```{r}
+#| label: fig-heat
+#| fig-cap: "Medalhas por disciplina dos dez países com mais medalhas."
+#| fig-height: 5.5
+
+top10 <- oficial |> arrange(desc(total), desc(ouro)) |> head(10) |> pull(pais)
+
+med_pais |>
+  filter(pais %in% top10) |>
+  count(pais, disciplina_pt) |>
+  complete(pais = top10, disciplina_pt = unique(med_pais$disciplina_pt), fill = list(n = 0)) |>
+  mutate(pais = factor(pais, levels = rev(top10))) |>
+  ggplot(aes(disciplina_pt, pais, fill = n)) +
+  geom_tile(colour = "white") +
+  geom_text(aes(label = ifelse(n > 0, n, "")), size = 3) +
+  scale_fill_gradient(low = "#f4f8fb", high = "#1f4e79", name = "Medalhas") +
+  labs(x = NULL, y = NULL) +
+  theme(axis.text.x = element_text(angle = 55, hjust = 1))
+```
+
+```{r}
+#| label: continente
+
+tab_cont <- med_pais |>
+  mutate(regiao = ifelse(continente == "Europa", "Europa", "Fora da Europa")) |>
+  count(grupo, regiao) |>
+  pivot_wider(names_from = regiao, values_from = n, values_fill = 0)
+
+m <- as.matrix(tab_cont[, -1])
+qui <- chisq.test(m, simulate.p.value = TRUE, B = 10000)
+V <- sqrt(qui$statistic / (sum(m) * (min(dim(m)) - 1)))
+```
+
+Os países europeus ficaram com `r round(100 * sum(m[, "Europa"]) / sum(m), 1)`% das medalhas. O teste qui-quadrado entre grupo de esportes e continente (Europa contra o resto) deu $\chi^2$ = `r round(qui$statistic, 2)` com p < 0,001, e o V de Cramér foi `r round(V, 2)`. Então existe associação, de força moderada. Pela @tbl-grupos, a Europa domina principalmente os trenós e os esportes de neve, enquanto na patinação e nos esportes de equipe no gelo a divisão é mais equilibrada.
+
+```{r}
+#| label: tbl-grupos
+#| tbl-cap: "Medalhas por grupo de esportes e região."
+
+tab_cont |>
+  mutate(Total = Europa + `Fora da Europa`,
+         `% Europa` = round(100 * Europa / Total, 1)) |>
+  rename(Grupo = grupo) |>
+  kable()
+```
+
+# Conclusão {#sec-conclusao}
+
+Este trabalho analisou as `r tot_med` medalhas dos `r nrow(eventos)` eventos de Milão-Cortina 2026. Os principais resultados foram:
+
+- as medalhas ficaram concentradas em poucos países: o Gini foi de `r round(G, 2)` e os cinco primeiros ganharam `r round(100 * top5, 1)`% das medalhas;
+- o ranking oficial e o ranking pelo total de medalhas são parecidos (Spearman = `r round(rho, 2)`), mas países como Japão e Países Baixos mudam bastante de posição (@fig-rank);
+- nenhum país teve proporção de ouros diferente da proporção geral, mas o teste tem pouco poder com tão poucas medalhas por país;
+- o total de medalhas por país não segue uma Poisson, porque a variância é muito maior que a média (@fig-poisson);
+- muitos países são especializados em poucas disciplinas, e o tipo de esporte tem relação com o continente.
+
+O trabalho tem algumas limitações. Usamos só uma edição dos Jogos, então não dá para medir, por exemplo, o efeito de ser o país sede. Também tratamos as medalhas como independentes, o que não é bem verdade quando um mesmo atleta ganha várias. Por fim, não usamos variáveis como população e PIB, que a literatura relaciona ao desempenho [@bernard2004; @johnson2004]. Comparar com edições anteriores e incluir essas variáveis seriam boas continuações.
+
+::: {.callout-note}
+# Declaração de Uso de Inteligência Artificial
+
+Este trabalho utilizou o assistente Claude como apoio na elaboração e revisão do código e dos textos e na adequação do relatório ao modelo da disciplina. As análises e as interpretações foram revisadas pelo grupo, que é responsável pelo conteúdo final.
+:::
+
+# Referências Bibliográficas {.unnumbered}
+
+::: {#refs}
+:::

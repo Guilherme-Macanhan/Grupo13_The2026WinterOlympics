@@ -1,0 +1,117 @@
+id_evento,esporte_ioc,disciplina,disciplina_pt,grupo,evento,genero,modalidade,ouro,prata,bronze
+1,Skiing,Alpine Skiing,Esqui alpino,Neve,Downhill,Masculino,Individual,SUI,ITA,ITA
+2,Skiing,Alpine Skiing,Esqui alpino,Neve,Super-G,Masculino,Individual,SUI,USA,SUI
+3,Skiing,Alpine Skiing,Esqui alpino,Neve,Giant Slalom,Masculino,Individual,BRA,SUI,SUI
+4,Skiing,Alpine Skiing,Esqui alpino,Neve,Slalom,Masculino,Individual,SUI,AUT,NOR
+5,Skiing,Alpine Skiing,Esqui alpino,Neve,Team Combined,Masculino,Equipe/Dupla,SUI,AUT;SUI,-
+6,Skiing,Alpine Skiing,Esqui alpino,Neve,Downhill,Feminino,Individual,USA,GER,ITA
+7,Skiing,Alpine Skiing,Esqui alpino,Neve,Super-G,Feminino,Individual,ITA,FRA,AUT
+8,Skiing,Alpine Skiing,Esqui alpino,Neve,Giant Slalom,Feminino,Individual,ITA,SWE;NOR,-
+9,Skiing,Alpine Skiing,Esqui alpino,Neve,Slalom,Feminino,Individual,USA,SUI,SWE
+10,Skiing,Alpine Skiing,Esqui alpino,Neve,Team Combined,Feminino,Equipe/Dupla,AUT,GER,USA
+11,Biathlon,Biathlon,Biatlo,Neve,Sprint,Masculino,Individual,FRA,NOR,NOR
+12,Biathlon,Biathlon,Biatlo,Neve,Pursuit,Masculino,Individual,SWE,NOR,FRA
+13,Biathlon,Biathlon,Biatlo,Neve,Mass Start,Masculino,Individual,NOR,NOR,FRA
+14,Biathlon,Biathlon,Biatlo,Neve,Individual,Masculino,Individual,NOR,FRA,NOR
+15,Biathlon,Biathlon,Biatlo,Neve,Relay,Masculino,Equipe/Dupla,FRA,NOR,SWE
+16,Biathlon,Biathlon,Biatlo,Neve,Sprint,Feminino,Individual,NOR,FRA,FRA
+17,Biathlon,Biathlon,Biatlo,Neve,Pursuit,Feminino,Individual,ITA,NOR,FIN
+18,Biathlon,Biathlon,Biatlo,Neve,Mass Start,Feminino,Individual,FRA,FRA,CZE
+19,Biathlon,Biathlon,Biatlo,Neve,Individual,Feminino,Individual,FRA,FRA,BUL
+20,Biathlon,Biathlon,Biatlo,Neve,Relay,Feminino,Equipe/Dupla,FRA,SWE,NOR
+21,Biathlon,Biathlon,Biatlo,Neve,Relay,Misto,Equipe/Dupla,FRA,ITA,GER
+22,Bobsleigh,Bobsleigh,Bobsled,Trenós,Two-man,Masculino,Equipe/Dupla,GER,GER,GER
+23,Bobsleigh,Bobsleigh,Bobsled,Trenós,Four-man,Masculino,Equipe/Dupla,GER,GER,SUI
+24,Bobsleigh,Bobsleigh,Bobsled,Trenós,Two-woman,Feminino,Equipe/Dupla,GER,GER,USA
+25,Bobsleigh,Bobsleigh,Bobsled,Trenós,Monobob,Feminino,Individual,USA,GER,USA
+26,Bobsleigh,Skeleton,Skeleton,Trenós,Skeleton,Masculino,Individual,GBR,GER,GER
+27,Bobsleigh,Skeleton,Skeleton,Trenós,Skeleton,Feminino,Individual,AUT,GER,GER
+28,Bobsleigh,Skeleton,Skeleton,Trenós,Team,Misto,Equipe/Dupla,GBR,GER,GER
+29,Skiing,Cross-Country Skiing,Esqui cross-country,Neve,Sprint,Masculino,Individual,NOR,USA,NOR
+30,Skiing,Cross-Country Skiing,Esqui cross-country,Neve,10 km,Masculino,Individual,NOR,FRA,NOR
+31,Skiing,Cross-Country Skiing,Esqui cross-country,Neve,50 km,Masculino,Individual,NOR,NOR,NOR
+32,Skiing,Cross-Country Skiing,Esqui cross-country,Neve,Skiathlon,Masculino,Individual,NOR,FRA,NOR
+33,Skiing,Cross-Country Skiing,Esqui cross-country,Neve,Relay,Masculino,Equipe/Dupla,NOR,FRA,ITA
+34,Skiing,Cross-Country Skiing,Esqui cross-country,Neve,Team Sprint,Masculino,Equipe/Dupla,NOR,USA,ITA
+35,Skiing,Cross-Country Skiing,Esqui cross-country,Neve,Sprint,Feminino,Individual,SWE,SWE,SWE
+36,Skiing,Cross-Country Skiing,Esqui cross-country,Neve,10 km,Feminino,Individual,SWE,SWE,USA
+37,Skiing,Cross-Country Skiing,Esqui cross-country,Neve,50 km,Feminino,Individual,SWE,NOR,SUI
+38,Skiing,Cross-Country Skiing,Esqui cross-country,Neve,Skiathlon,Feminino,Individual,SWE,SWE,NOR
+39,Skiing,Cross-Country Skiing,Esqui cross-country,Neve,Relay,Feminino,Equipe/Dupla,NOR,SWE,FIN
+40,Skiing,Cross-Country Skiing,Esqui cross-country,Neve,Team Sprint,Feminino,Equipe/Dupla,SWE,SUI,GER
+41,Curling,Curling,Curling,Equipe no gelo,Team,Masculino,Equipe/Dupla,CAN,GBR,SUI
+42,Curling,Curling,Curling,Equipe no gelo,Team,Feminino,Equipe/Dupla,SWE,SUI,CAN
+43,Curling,Curling,Curling,Equipe no gelo,Doubles,Misto,Equipe/Dupla,SWE,USA,ITA
+44,Skating,Figure Skating,Patinação artística,Patinação,Singles,Masculino,Individual,KAZ,JPN,JPN
+45,Skating,Figure Skating,Patinação artística,Patinação,Singles,Feminino,Individual,USA,JPN,JPN
+46,Skating,Figure Skating,Patinação artística,Patinação,Pairs,Misto,Equipe/Dupla,JPN,GEO,GER
+47,Skating,Figure Skating,Patinação artística,Patinação,Ice Dance,Misto,Equipe/Dupla,FRA,USA,CAN
+48,Skating,Figure Skating,Patinação artística,Patinação,Team,Misto,Equipe/Dupla,USA,JPN,ITA
+49,Skiing,Freestyle Skiing,Esqui estilo livre,Neve,Moguls,Masculino,Individual,AUS,CAN,JPN
+50,Skiing,Freestyle Skiing,Esqui estilo livre,Neve,Aerials,Masculino,Individual,CHN,SUI,CHN
+51,Skiing,Freestyle Skiing,Esqui estilo livre,Neve,Ski Cross,Masculino,Individual,ITA,ITA,SUI
+52,Skiing,Freestyle Skiing,Esqui estilo livre,Neve,Halfpipe,Masculino,Individual,USA,EST,CAN
+53,Skiing,Freestyle Skiing,Esqui estilo livre,Neve,Dual Moguls,Masculino,Individual,CAN,JPN,AUS
+54,Skiing,Freestyle Skiing,Esqui estilo livre,Neve,Slopestyle,Masculino,Individual,NOR,USA,NZL
+55,Skiing,Freestyle Skiing,Esqui estilo livre,Neve,Big Air,Masculino,Individual,NOR,USA,AUT
+56,Skiing,Freestyle Skiing,Esqui estilo livre,Neve,Moguls,Feminino,Individual,USA,USA,FRA
+57,Skiing,Freestyle Skiing,Esqui estilo livre,Neve,Aerials,Feminino,Individual,CHN,AUS,CHN
+58,Skiing,Freestyle Skiing,Esqui estilo livre,Neve,Ski Cross,Feminino,Individual,GER,SUI,SWE
+59,Skiing,Freestyle Skiing,Esqui estilo livre,Neve,Halfpipe,Feminino,Individual,CHN,CHN,GBR
+60,Skiing,Freestyle Skiing,Esqui estilo livre,Neve,Slopestyle,Feminino,Individual,SUI,CHN,CAN
+61,Skiing,Freestyle Skiing,Esqui estilo livre,Neve,Big Air,Feminino,Individual,CAN,CHN,ITA
+62,Skiing,Freestyle Skiing,Esqui estilo livre,Neve,Dual Moguls,Feminino,Individual,AUS,USA,USA
+63,Skiing,Freestyle Skiing,Esqui estilo livre,Neve,Team Aerials,Misto,Equipe/Dupla,USA,SUI,CHN
+64,Ice Hockey,Ice Hockey,Hóquei no gelo,Equipe no gelo,Ice Hockey,Masculino,Equipe/Dupla,USA,CAN,FIN
+65,Ice Hockey,Ice Hockey,Hóquei no gelo,Equipe no gelo,Ice Hockey,Feminino,Equipe/Dupla,USA,CAN,SUI
+66,Luge,Luge,Luge,Trenós,Singles,Masculino,Individual,GER,AUT,ITA
+67,Luge,Luge,Luge,Trenós,Doubles,Masculino,Equipe/Dupla,ITA,AUT,GER
+68,Luge,Luge,Luge,Trenós,Singles,Feminino,Individual,GER,LAT,USA
+69,Luge,Luge,Luge,Trenós,Doubles,Feminino,Equipe/Dupla,ITA,GER,AUT
+70,Luge,Luge,Luge,Trenós,Team Relay,Misto,Equipe/Dupla,GER,AUT,ITA
+71,Skiing,Nordic Combined,Combinado nórdico,Neve,Team,Masculino,Equipe/Dupla,NOR,FIN,AUT
+72,Skiing,Nordic Combined,Combinado nórdico,Neve,Individual,Masculino,Individual,NOR,AUT,FIN
+73,Skiing,Nordic Combined,Combinado nórdico,Neve,Sprint,Masculino,Individual,NOR,AUT,FIN
+74,Skating,Short Track Speed Skating,Patinação de velocidade em pista curta,Patinação,500 m,Masculino,Individual,CAN,NED,NED
+75,Skating,Short Track Speed Skating,Patinação de velocidade em pista curta,Patinação,1000 m,Masculino,Individual,NED,CHN,KOR
+76,Skating,Short Track Speed Skating,Patinação de velocidade em pista curta,Patinação,1500 m,Masculino,Individual,NED,KOR,LAT
+77,Skating,Short Track Speed Skating,Patinação de velocidade em pista curta,Patinação,Relay,Masculino,Equipe/Dupla,NED,KOR,ITA
+78,Skating,Short Track Speed Skating,Patinação de velocidade em pista curta,Patinação,500 m,Feminino,Individual,NED,ITA,CAN
+79,Skating,Short Track Speed Skating,Patinação de velocidade em pista curta,Patinação,1000 m,Feminino,Individual,NED,CAN,KOR
+80,Skating,Short Track Speed Skating,Patinação de velocidade em pista curta,Patinação,1500 m,Feminino,Individual,KOR,KOR,USA
+81,Skating,Short Track Speed Skating,Patinação de velocidade em pista curta,Patinação,Relay,Feminino,Equipe/Dupla,KOR,ITA,CAN
+82,Skating,Short Track Speed Skating,Patinação de velocidade em pista curta,Patinação,Relay,Misto,Equipe/Dupla,ITA,CAN,BEL
+83,Skiing,Ski Jumping,Salto de esqui,Neve,Normal Hill,Masculino,Individual,GER,POL,JPN;SUI
+84,Skiing,Ski Jumping,Salto de esqui,Neve,Large Hill,Masculino,Individual,SLO,JPN,POL
+85,Skiing,Ski Jumping,Salto de esqui,Neve,Large Hill Team,Masculino,Equipe/Dupla,AUT,POL,NOR
+86,Skiing,Ski Jumping,Salto de esqui,Neve,Normal Hill,Feminino,Individual,NOR,SLO,JPN
+87,Skiing,Ski Jumping,Salto de esqui,Neve,Large Hill,Feminino,Individual,NOR,NOR,SLO
+88,Skiing,Ski Jumping,Salto de esqui,Neve,Normal Hill Team,Misto,Equipe/Dupla,SLO,NOR,JPN
+89,Ski Mountaineering,Ski Mountaineering,Esqui de montanha,Neve,Sprint,Masculino,Individual,ESP,AIN,FRA
+90,Ski Mountaineering,Ski Mountaineering,Esqui de montanha,Neve,Sprint,Feminino,Individual,SUI,FRA,ESP
+91,Ski Mountaineering,Ski Mountaineering,Esqui de montanha,Neve,Relay,Misto,Equipe/Dupla,FRA,SUI,ESP
+92,Skiing,Snowboarding,Snowboard,Neve,Parallel Giant Slalom,Masculino,Individual,AUT,KOR,BUL
+93,Skiing,Snowboarding,Snowboard,Neve,Slopestyle,Masculino,Individual,CHN,JPN,USA
+94,Skiing,Snowboarding,Snowboard,Neve,Halfpipe,Masculino,Individual,JPN,AUS,JPN
+95,Skiing,Snowboarding,Snowboard,Neve,Snowboard Cross,Masculino,Individual,AUT,CAN,AUT
+96,Skiing,Snowboarding,Snowboard,Neve,Big Air,Masculino,Individual,JPN,JPN,CHN
+97,Skiing,Snowboarding,Snowboard,Neve,Parallel Giant Slalom,Feminino,Individual,CZE,AUT,ITA
+98,Skiing,Snowboarding,Snowboard,Neve,Slopestyle,Feminino,Individual,JPN,NZL,JPN
+99,Skiing,Snowboarding,Snowboard,Neve,Halfpipe,Feminino,Individual,KOR,USA,JPN
+100,Skiing,Snowboarding,Snowboard,Neve,Snowboard Cross,Feminino,Individual,AUS,CZE,ITA
+101,Skiing,Snowboarding,Snowboard,Neve,Big Air,Feminino,Individual,JPN,NZL,KOR
+102,Skiing,Snowboarding,Snowboard,Neve,Team Snowboard Cross,Misto,Equipe/Dupla,GBR,ITA,FRA
+103,Skating,Speed Skating,Patinação de velocidade,Patinação,500 m,Masculino,Individual,USA,NED,CAN
+104,Skating,Speed Skating,Patinação de velocidade,Patinação,1000 m,Masculino,Individual,USA,NED,CHN
+105,Skating,Speed Skating,Patinação de velocidade,Patinação,1500 m,Masculino,Individual,CHN,USA,NED
+106,Skating,Speed Skating,Patinação de velocidade,Patinação,5000 m,Masculino,Individual,NOR,CZE,ITA
+107,Skating,Speed Skating,Patinação de velocidade,Patinação,10000 m,Masculino,Individual,CZE,POL,NED
+108,Skating,Speed Skating,Patinação de velocidade,Patinação,Mass Start,Masculino,Individual,NED,DEN,ITA
+109,Skating,Speed Skating,Patinação de velocidade,Patinação,Team Pursuit,Masculino,Equipe/Dupla,ITA,USA,CHN
+110,Skating,Speed Skating,Patinação de velocidade,Patinação,500 m,Feminino,Individual,NED,NED,JPN
+111,Skating,Speed Skating,Patinação de velocidade,Patinação,1000 m,Feminino,Individual,NED,NED,JPN
+112,Skating,Speed Skating,Patinação de velocidade,Patinação,1500 m,Feminino,Individual,NED,NOR,CAN
+113,Skating,Speed Skating,Patinação de velocidade,Patinação,3000 m,Feminino,Individual,ITA,NOR,CAN
+114,Skating,Speed Skating,Patinação de velocidade,Patinação,5000 m,Feminino,Individual,ITA,NED,NOR
+115,Skating,Speed Skating,Patinação de velocidade,Patinação,Mass Start,Feminino,Individual,NED,CAN,USA
+116,Skating,Speed Skating,Patinação de velocidade,Patinação,Team Pursuit,Feminino,Equipe/Dupla,CAN,NED,JPN

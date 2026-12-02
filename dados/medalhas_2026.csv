@@ -1,0 +1,350 @@
+id_evento,esporte_ioc,disciplina,disciplina_pt,grupo,evento,genero,modalidade,medalha,noc
+1,Skiing,Alpine Skiing,Esqui alpino,Neve,Downhill,Masculino,Individual,ouro,SUI
+1,Skiing,Alpine Skiing,Esqui alpino,Neve,Downhill,Masculino,Individual,prata,ITA
+1,Skiing,Alpine Skiing,Esqui alpino,Neve,Downhill,Masculino,Individual,bronze,ITA
+2,Skiing,Alpine Skiing,Esqui alpino,Neve,Super-G,Masculino,Individual,ouro,SUI
+2,Skiing,Alpine Skiing,Esqui alpino,Neve,Super-G,Masculino,Individual,prata,USA
+2,Skiing,Alpine Skiing,Esqui alpino,Neve,Super-G,Masculino,Individual,bronze,SUI
+3,Skiing,Alpine Skiing,Esqui alpino,Neve,Giant Slalom,Masculino,Individual,ouro,BRA
+3,Skiing,Alpine Skiing,Esqui alpino,Neve,Giant Slalom,Masculino,Individual,prata,SUI
+3,Skiing,Alpine Skiing,Esqui alpino,Neve,Giant Slalom,Masculino,Individual,bronze,SUI
+4,Skiing,Alpine Skiing,Esqui alpino,Neve,Slalom,Masculino,Individual,ouro,SUI
+4,Skiing,Alpine Skiing,Esqui alpino,Neve,Slalom,Masculino,Individual,prata,AUT
+4,Skiing,Alpine Skiing,Esqui alpino,Neve,Slalom,Masculino,Individual,bronze,NOR
+5,Skiing,Alpine Skiing,Esqui alpino,Neve,Team Combined,Masculino,Equipe/Dupla,ouro,SUI
+5,Skiing,Alpine Skiing,Esqui alpino,Neve,Team Combined,Masculino,Equipe/Dupla,prata,AUT
+5,Skiing,Alpine Skiing,Esqui alpino,Neve,Team Combined,Masculino,Equipe/Dupla,prata,SUI
+6,Skiing,Alpine Skiing,Esqui alpino,Neve,Downhill,Feminino,Individual,ouro,USA
+6,Skiing,Alpine Skiing,Esqui alpino,Neve,Downhill,Feminino,Individual,prata,GER
+6,Skiing,Alpine Skiing,Esqui alpino,Neve,Downhill,Feminino,Individual,bronze,ITA
+7,Skiing,Alpine Skiing,Esqui alpino,Neve,Super-G,Feminino,Individual,ouro,ITA
+7,Skiing,Alpine Skiing,Esqui alpino,Neve,Super-G,Feminino,Individual,prata,FRA
+7,Skiing,Alpine Skiing,Esqui alpino,Neve,Super-G,Feminino,Individual,bronze,AUT
+8,Skiing,Alpine Skiing,Esqui alpino,Neve,Giant Slalom,Feminino,Individual,ouro,ITA
+8,Skiing,Alpine Skiing,Esqui alpino,Neve,Giant Slalom,Feminino,Individual,prata,SWE
+8,Skiing,Alpine Skiing,Esqui alpino,Neve,Giant Slalom,Feminino,Individual,prata,NOR
+9,Skiing,Alpine Skiing,Esqui alpino,Neve,Slalom,Feminino,Individual,ouro,USA
+9,Skiing,Alpine Skiing,Esqui alpino,Neve,Slalom,Feminino,Individual,prata,SUI
+9,Skiing,Alpine Skiing,Esqui alpino,Neve,Slalom,Feminino,Individual,bronze,SWE
+10,Skiing,Alpine Skiing,Esqui alpino,Neve,Team Combined,Feminino,Equipe/Dupla,ouro,AUT
+10,Skiing,Alpine Skiing,Esqui alpino,Neve,Team Combined,Feminino,Equipe/Dupla,prata,GER
+10,Skiing,Alpine Skiing,Esqui alpino,Neve,Team Combined,Feminino,Equipe/Dupla,bronze,USA
+11,Biathlon,Biathlon,Biatlo,Neve,Sprint,Masculino,Individual,ouro,FRA
+11,Biathlon,Biathlon,Biatlo,Neve,Sprint,Masculino,Individual,prata,NOR
+11,Biathlon,Biathlon,Biatlo,Neve,Sprint,Masculino,Individual,bronze,NOR
+12,Biathlon,Biathlon,Biatlo,Neve,Pursuit,Masculino,Individual,ouro,SWE
+12,Biathlon,Biathlon,Biatlo,Neve,Pursuit,Masculino,Individual,prata,NOR
+12,Biathlon,Biathlon,Biatlo,Neve,Pursuit,Masculino,Individual,bronze,FRA
+13,Biathlon,Biathlon,Biatlo,Neve,Mass Start,Masculino,Individual,ouro,NOR
+13,Biathlon,Biathlon,Biatlo,Neve,Mass Start,Masculino,Individual,prata,NOR
+13,Biathlon,Biathlon,Biatlo,Neve,Mass Start,Masculino,Individual,bronze,FRA
+14,Biathlon,Biathlon,Biatlo,Neve,Individual,Masculino,Individual,ouro,NOR
+14,Biathlon,Biathlon,Biatlo,Neve,Individual,Masculino,Individual,prata,FRA
+14,Biathlon,Biathlon,Biatlo,Neve,Individual,Masculino,Individual,bronze,NOR
+15,Biathlon,Biathlon,Biatlo,Neve,Relay,Masculino,Equipe/Dupla,ouro,FRA
+15,Biathlon,Biathlon,Biatlo,Neve,Relay,Masculino,Equipe/Dupla,prata,NOR
+15,Biathlon,Biathlon,Biatlo,Neve,Relay,Masculino,Equipe/Dupla,bronze,SWE
+16,Biathlon,Biathlon,Biatlo,Neve,Sprint,Feminino,Individual,ouro,NOR
+16,Biathlon,Biathlon,Biatlo,Neve,Sprint,Feminino,Individual,prata,FRA
+16,Biathlon,Biathlon,Biatlo,Neve,Sprint,Feminino,Individual,bronze,FRA
+17,Biathlon,Biathlon,Biatlo,Neve,Pursuit,Feminino,Individual,ouro,ITA
+17,Biathlon,Biathlon,Biatlo,Neve,Pursuit,Feminino,Individual,prata,NOR
+17,Biathlon,Biathlon,Biatlo,Neve,Pursuit,Feminino,Individual,bronze,FIN
+18,Biathlon,Biathlon,Biatlo,Neve,Mass Start,Feminino,Individual,ouro,FRA
+18,Biathlon,Biathlon,Biatlo,Neve,Mass Start,Feminino,Individual,prata,FRA
+18,Biathlon,Biathlon,Biatlo,Neve,Mass Start,Feminino,Individual,bronze,CZE
+19,Biathlon,Biathlon,Biatlo,Neve,Individual,Feminino,Individual,ouro,FRA
+19,Biathlon,Biathlon,Biatlo,Neve,Individual,Feminino,Individual,prata,FRA
+19,Biathlon,Biathlon,Biatlo,Neve,Individual,Feminino,Individual,bronze,BUL
+20,Biathlon,Biathlon,Biatlo,Neve,Relay,Feminino,Equipe/Dupla,ouro,FRA
+20,Biathlon,Biathlon,Biatlo,Neve,Relay,Feminino,Equipe/Dupla,prata,SWE
+20,Biathlon,Biathlon,Biatlo,Neve,Relay,Feminino,Equipe/Dupla,bronze,NOR
+21,Biathlon,Biathlon,Biatlo,Neve,Relay,Misto,Equipe/Dupla,ouro,FRA
+21,Biathlon,Biathlon,Biatlo,Neve,Relay,Misto,Equipe/Dupla,prata,ITA
+21,Biathlon,Biathlon,Biatlo,Neve,Relay,Misto,Equipe/Dupla,bronze,GER
+22,Bobsleigh,Bobsleigh,Bobsled,Trenós,Two-man,Masculino,Equipe/Dupla,ouro,GER
+22,Bobsleigh,Bobsleigh,Bobsled,Trenós,Two-man,Masculino,Equipe/Dupla,prata,GER
+22,Bobsleigh,Bobsleigh,Bobsled,Trenós,Two-man,Masculino,Equipe/Dupla,bronze,GER
+23,Bobsleigh,Bobsleigh,Bobsled,Trenós,Four-man,Masculino,Equipe/Dupla,ouro,GER
+23,Bobsleigh,Bobsleigh,Bobsled,Trenós,Four-man,Masculino,Equipe/Dupla,prata,GER
+23,Bobsleigh,Bobsleigh,Bobsled,Trenós,Four-man,Masculino,Equipe/Dupla,bronze,SUI
+24,Bobsleigh,Bobsleigh,Bobsled,Trenós,Two-woman,Feminino,Equipe/Dupla,ouro,GER
+24,Bobsleigh,Bobsleigh,Bobsled,Trenós,Two-woman,Feminino,Equipe/Dupla,prata,GER
+24,Bobsleigh,Bobsleigh,Bobsled,Trenós,Two-woman,Feminino,Equipe/Dupla,bronze,USA
+25,Bobsleigh,Bobsleigh,Bobsled,Trenós,Monobob,Feminino,Individual,ouro,USA
+25,Bobsleigh,Bobsleigh,Bobsled,Trenós,Monobob,Feminino,Individual,prata,GER
+25,Bobsleigh,Bobsleigh,Bobsled,Trenós,Monobob,Feminino,Individual,bronze,USA
+26,Bobsleigh,Skeleton,Skeleton,Trenós,Skeleton,Masculino,Individual,ouro,GBR
+26,Bobsleigh,Skeleton,Skeleton,Trenós,Skeleton,Masculino,Individual,prata,GER
+26,Bobsleigh,Skeleton,Skeleton,Trenós,Skeleton,Masculino,Individual,bronze,GER
+27,Bobsleigh,Skeleton,Skeleton,Trenós,Skeleton,Feminino,Individual,ouro,AUT
+27,Bobsleigh,Skeleton,Skeleton,Trenós,Skeleton,Feminino,Individual,prata,GER
+27,Bobsleigh,Skeleton,Skeleton,Trenós,Skeleton,Feminino,Individual,bronze,GER
+28,Bobsleigh,Skeleton,Skeleton,Trenós,Team,Misto,Equipe/Dupla,ouro,GBR
+28,Bobsleigh,Skeleton,Skeleton,Trenós,Team,Misto,Equipe/Dupla,prata,GER
+28,Bobsleigh,Skeleton,Skeleton,Trenós,Team,Misto,Equipe/Dupla,bronze,GER
+29,Skiing,Cross-Country Skiing,Esqui cross-country,Neve,Sprint,Masculino,Individual,ouro,NOR
+29,Skiing,Cross-Country Skiing,Esqui cross-country,Neve,Sprint,Masculino,Individual,prata,USA
+29,Skiing,Cross-Country Skiing,Esqui cross-country,Neve,Sprint,Masculino,Individual,bronze,NOR
+30,Skiing,Cross-Country Skiing,Esqui cross-country,Neve,10 km,Masculino,Individual,ouro,NOR
+30,Skiing,Cross-Country Skiing,Esqui cross-country,Neve,10 km,Masculino,Individual,prata,FRA
+30,Skiing,Cross-Country Skiing,Esqui cross-country,Neve,10 km,Masculino,Individual,bronze,NOR
+31,Skiing,Cross-Country Skiing,Esqui cross-country,Neve,50 km,Masculino,Individual,ouro,NOR
+31,Skiing,Cross-Country Skiing,Esqui cross-country,Neve,50 km,Masculino,Individual,prata,NOR
+31,Skiing,Cross-Country Skiing,Esqui cross-country,Neve,50 km,Masculino,Individual,bronze,NOR
+32,Skiing,Cross-Country Skiing,Esqui cross-country,Neve,Skiathlon,Masculino,Individual,ouro,NOR
+32,Skiing,Cross-Country Skiing,Esqui cross-country,Neve,Skiathlon,Masculino,Individual,prata,FRA
+32,Skiing,Cross-Country Skiing,Esqui cross-country,Neve,Skiathlon,Masculino,Individual,bronze,NOR
+33,Skiing,Cross-Country Skiing,Esqui cross-country,Neve,Relay,Masculino,Equipe/Dupla,ouro,NOR
+33,Skiing,Cross-Country Skiing,Esqui cross-country,Neve,Relay,Masculino,Equipe/Dupla,prata,FRA
+33,Skiing,Cross-Country Skiing,Esqui cross-country,Neve,Relay,Masculino,Equipe/Dupla,bronze,ITA
+34,Skiing,Cross-Country Skiing,Esqui cross-country,Neve,Team Sprint,Masculino,Equipe/Dupla,ouro,NOR
+34,Skiing,Cross-Country Skiing,Esqui cross-country,Neve,Team Sprint,Masculino,Equipe/Dupla,prata,USA
+34,Skiing,Cross-Country Skiing,Esqui cross-country,Neve,Team Sprint,Masculino,Equipe/Dupla,bronze,ITA
+35,Skiing,Cross-Country Skiing,Esqui cross-country,Neve,Sprint,Feminino,Individual,ouro,SWE
+35,Skiing,Cross-Country Skiing,Esqui cross-country,Neve,Sprint,Feminino,Individual,prata,SWE
+35,Skiing,Cross-Country Skiing,Esqui cross-country,Neve,Sprint,Feminino,Individual,bronze,SWE
+36,Skiing,Cross-Country Skiing,Esqui cross-country,Neve,10 km,Feminino,Individual,ouro,SWE
+36,Skiing,Cross-Country Skiing,Esqui cross-country,Neve,10 km,Feminino,Individual,prata,SWE
+36,Skiing,Cross-Country Skiing,Esqui cross-country,Neve,10 km,Feminino,Individual,bronze,USA
+37,Skiing,Cross-Country Skiing,Esqui cross-country,Neve,50 km,Feminino,Individual,ouro,SWE
+37,Skiing,Cross-Country Skiing,Esqui cross-country,Neve,50 km,Feminino,Individual,prata,NOR
+37,Skiing,Cross-Country Skiing,Esqui cross-country,Neve,50 km,Feminino,Individual,bronze,SUI
+38,Skiing,Cross-Country Skiing,Esqui cross-country,Neve,Skiathlon,Feminino,Individual,ouro,SWE
+38,Skiing,Cross-Country Skiing,Esqui cross-country,Neve,Skiathlon,Feminino,Individual,prata,SWE
+38,Skiing,Cross-Country Skiing,Esqui cross-country,Neve,Skiathlon,Feminino,Individual,bronze,NOR
+39,Skiing,Cross-Country Skiing,Esqui cross-country,Neve,Relay,Feminino,Equipe/Dupla,ouro,NOR
+39,Skiing,Cross-Country Skiing,Esqui cross-country,Neve,Relay,Feminino,Equipe/Dupla,prata,SWE
+39,Skiing,Cross-Country Skiing,Esqui cross-country,Neve,Relay,Feminino,Equipe/Dupla,bronze,FIN
+40,Skiing,Cross-Country Skiing,Esqui cross-country,Neve,Team Sprint,Feminino,Equipe/Dupla,ouro,SWE
+40,Skiing,Cross-Country Skiing,Esqui cross-country,Neve,Team Sprint,Feminino,Equipe/Dupla,prata,SUI
+40,Skiing,Cross-Country Skiing,Esqui cross-country,Neve,Team Sprint,Feminino,Equipe/Dupla,bronze,GER
+41,Curling,Curling,Curling,Equipe no gelo,Team,Masculino,Equipe/Dupla,ouro,CAN
+41,Curling,Curling,Curling,Equipe no gelo,Team,Masculino,Equipe/Dupla,prata,GBR
+41,Curling,Curling,Curling,Equipe no gelo,Team,Masculino,Equipe/Dupla,bronze,SUI
+42,Curling,Curling,Curling,Equipe no gelo,Team,Feminino,Equipe/Dupla,ouro,SWE
+42,Curling,Curling,Curling,Equipe no gelo,Team,Feminino,Equipe/Dupla,prata,SUI
+42,Curling,Curling,Curling,Equipe no gelo,Team,Feminino,Equipe/Dupla,bronze,CAN
+43,Curling,Curling,Curling,Equipe no gelo,Doubles,Misto,Equipe/Dupla,ouro,SWE
+43,Curling,Curling,Curling,Equipe no gelo,Doubles,Misto,Equipe/Dupla,prata,USA
+43,Curling,Curling,Curling,Equipe no gelo,Doubles,Misto,Equipe/Dupla,bronze,ITA
+44,Skating,Figure Skating,Patinação artística,Patinação,Singles,Masculino,Individual,ouro,KAZ
+44,Skating,Figure Skating,Patinação artística,Patinação,Singles,Masculino,Individual,prata,JPN
+44,Skating,Figure Skating,Patinação artística,Patinação,Singles,Masculino,Individual,bronze,JPN
+45,Skating,Figure Skating,Patinação artística,Patinação,Singles,Feminino,Individual,ouro,USA
+45,Skating,Figure Skating,Patinação artística,Patinação,Singles,Feminino,Individual,prata,JPN
+45,Skating,Figure Skating,Patinação artística,Patinação,Singles,Feminino,Individual,bronze,JPN
+46,Skating,Figure Skating,Patinação artística,Patinação,Pairs,Misto,Equipe/Dupla,ouro,JPN
+46,Skating,Figure Skating,Patinação artística,Patinação,Pairs,Misto,Equipe/Dupla,prata,GEO
+46,Skating,Figure Skating,Patinação artística,Patinação,Pairs,Misto,Equipe/Dupla,bronze,GER
+47,Skating,Figure Skating,Patinação artística,Patinação,Ice Dance,Misto,Equipe/Dupla,ouro,FRA
+47,Skating,Figure Skating,Patinação artística,Patinação,Ice Dance,Misto,Equipe/Dupla,prata,USA
+47,Skating,Figure Skating,Patinação artística,Patinação,Ice Dance,Misto,Equipe/Dupla,bronze,CAN
+48,Skating,Figure Skating,Patinação artística,Patinação,Team,Misto,Equipe/Dupla,ouro,USA
+48,Skating,Figure Skating,Patinação artística,Patinação,Team,Misto,Equipe/Dupla,prata,JPN
+48,Skating,Figure Skating,Patinação artística,Patinação,Team,Misto,Equipe/Dupla,bronze,ITA
+49,Skiing,Freestyle Skiing,Esqui estilo livre,Neve,Moguls,Masculino,Individual,ouro,AUS
+49,Skiing,Freestyle Skiing,Esqui estilo livre,Neve,Moguls,Masculino,Individual,prata,CAN
+49,Skiing,Freestyle Skiing,Esqui estilo livre,Neve,Moguls,Masculino,Individual,bronze,JPN
+50,Skiing,Freestyle Skiing,Esqui estilo livre,Neve,Aerials,Masculino,Individual,ouro,CHN
+50,Skiing,Freestyle Skiing,Esqui estilo livre,Neve,Aerials,Masculino,Individual,prata,SUI
+50,Skiing,Freestyle Skiing,Esqui estilo livre,Neve,Aerials,Masculino,Individual,bronze,CHN
+51,Skiing,Freestyle Skiing,Esqui estilo livre,Neve,Ski Cross,Masculino,Individual,ouro,ITA
+51,Skiing,Freestyle Skiing,Esqui estilo livre,Neve,Ski Cross,Masculino,Individual,prata,ITA
+51,Skiing,Freestyle Skiing,Esqui estilo livre,Neve,Ski Cross,Masculino,Individual,bronze,SUI
+52,Skiing,Freestyle Skiing,Esqui estilo livre,Neve,Halfpipe,Masculino,Individual,ouro,USA
+52,Skiing,Freestyle Skiing,Esqui estilo livre,Neve,Halfpipe,Masculino,Individual,prata,EST
+52,Skiing,Freestyle Skiing,Esqui estilo livre,Neve,Halfpipe,Masculino,Individual,bronze,CAN
+53,Skiing,Freestyle Skiing,Esqui estilo livre,Neve,Dual Moguls,Masculino,Individual,ouro,CAN
+53,Skiing,Freestyle Skiing,Esqui estilo livre,Neve,Dual Moguls,Masculino,Individual,prata,JPN
+53,Skiing,Freestyle Skiing,Esqui estilo livre,Neve,Dual Moguls,Masculino,Individual,bronze,AUS
+54,Skiing,Freestyle Skiing,Esqui estilo livre,Neve,Slopestyle,Masculino,Individual,ouro,NOR
+54,Skiing,Freestyle Skiing,Esqui estilo livre,Neve,Slopestyle,Masculino,Individual,prata,USA
+54,Skiing,Freestyle Skiing,Esqui estilo livre,Neve,Slopestyle,Masculino,Individual,bronze,NZL
+55,Skiing,Freestyle Skiing,Esqui estilo livre,Neve,Big Air,Masculino,Individual,ouro,NOR
+55,Skiing,Freestyle Skiing,Esqui estilo livre,Neve,Big Air,Masculino,Individual,prata,USA
+55,Skiing,Freestyle Skiing,Esqui estilo livre,Neve,Big Air,Masculino,Individual,bronze,AUT
+56,Skiing,Freestyle Skiing,Esqui estilo livre,Neve,Moguls,Feminino,Individual,ouro,USA
+56,Skiing,Freestyle Skiing,Esqui estilo livre,Neve,Moguls,Feminino,Individual,prata,USA
+56,Skiing,Freestyle Skiing,Esqui estilo livre,Neve,Moguls,Feminino,Individual,bronze,FRA
+57,Skiing,Freestyle Skiing,Esqui estilo livre,Neve,Aerials,Feminino,Individual,ouro,CHN
+57,Skiing,Freestyle Skiing,Esqui estilo livre,Neve,Aerials,Feminino,Individual,prata,AUS
+57,Skiing,Freestyle Skiing,Esqui estilo livre,Neve,Aerials,Feminino,Individual,bronze,CHN
+58,Skiing,Freestyle Skiing,Esqui estilo livre,Neve,Ski Cross,Feminino,Individual,ouro,GER
+58,Skiing,Freestyle Skiing,Esqui estilo livre,Neve,Ski Cross,Feminino,Individual,prata,SUI
+58,Skiing,Freestyle Skiing,Esqui estilo livre,Neve,Ski Cross,Feminino,Individual,bronze,SWE
+59,Skiing,Freestyle Skiing,Esqui estilo livre,Neve,Halfpipe,Feminino,Individual,ouro,CHN
+59,Skiing,Freestyle Skiing,Esqui estilo livre,Neve,Halfpipe,Feminino,Individual,prata,CHN
+59,Skiing,Freestyle Skiing,Esqui estilo livre,Neve,Halfpipe,Feminino,Individual,bronze,GBR
+60,Skiing,Freestyle Skiing,Esqui estilo livre,Neve,Slopestyle,Feminino,Individual,ouro,SUI
+60,Skiing,Freestyle Skiing,Esqui estilo livre,Neve,Slopestyle,Feminino,Individual,prata,CHN
+60,Skiing,Freestyle Skiing,Esqui estilo livre,Neve,Slopestyle,Feminino,Individual,bronze,CAN
+61,Skiing,Freestyle Skiing,Esqui estilo livre,Neve,Big Air,Feminino,Individual,ouro,CAN
+61,Skiing,Freestyle Skiing,Esqui estilo livre,Neve,Big Air,Feminino,Individual,prata,CHN
+61,Skiing,Freestyle Skiing,Esqui estilo livre,Neve,Big Air,Feminino,Individual,bronze,ITA
+62,Skiing,Freestyle Skiing,Esqui estilo livre,Neve,Dual Moguls,Feminino,Individual,ouro,AUS
+62,Skiing,Freestyle Skiing,Esqui estilo livre,Neve,Dual Moguls,Feminino,Individual,prata,USA
+62,Skiing,Freestyle Skiing,Esqui estilo livre,Neve,Dual Moguls,Feminino,Individual,bronze,USA
+63,Skiing,Freestyle Skiing,Esqui estilo livre,Neve,Team Aerials,Misto,Equipe/Dupla,ouro,USA
+63,Skiing,Freestyle Skiing,Esqui estilo livre,Neve,Team Aerials,Misto,Equipe/Dupla,prata,SUI
+63,Skiing,Freestyle Skiing,Esqui estilo livre,Neve,Team Aerials,Misto,Equipe/Dupla,bronze,CHN
+64,Ice Hockey,Ice Hockey,Hóquei no gelo,Equipe no gelo,Ice Hockey,Masculino,Equipe/Dupla,ouro,USA
+64,Ice Hockey,Ice Hockey,Hóquei no gelo,Equipe no gelo,Ice Hockey,Masculino,Equipe/Dupla,prata,CAN
+64,Ice Hockey,Ice Hockey,Hóquei no gelo,Equipe no gelo,Ice Hockey,Masculino,Equipe/Dupla,bronze,FIN
+65,Ice Hockey,Ice Hockey,Hóquei no gelo,Equipe no gelo,Ice Hockey,Feminino,Equipe/Dupla,ouro,USA
+65,Ice Hockey,Ice Hockey,Hóquei no gelo,Equipe no gelo,Ice Hockey,Feminino,Equipe/Dupla,prata,CAN
+65,Ice Hockey,Ice Hockey,Hóquei no gelo,Equipe no gelo,Ice Hockey,Feminino,Equipe/Dupla,bronze,SUI
+66,Luge,Luge,Luge,Trenós,Singles,Masculino,Individual,ouro,GER
+66,Luge,Luge,Luge,Trenós,Singles,Masculino,Individual,prata,AUT
+66,Luge,Luge,Luge,Trenós,Singles,Masculino,Individual,bronze,ITA
+67,Luge,Luge,Luge,Trenós,Doubles,Masculino,Equipe/Dupla,ouro,ITA
+67,Luge,Luge,Luge,Trenós,Doubles,Masculino,Equipe/Dupla,prata,AUT
+67,Luge,Luge,Luge,Trenós,Doubles,Masculino,Equipe/Dupla,bronze,GER
+68,Luge,Luge,Luge,Trenós,Singles,Feminino,Individual,ouro,GER
+68,Luge,Luge,Luge,Trenós,Singles,Feminino,Individual,prata,LAT
+68,Luge,Luge,Luge,Trenós,Singles,Feminino,Individual,bronze,USA
+69,Luge,Luge,Luge,Trenós,Doubles,Feminino,Equipe/Dupla,ouro,ITA
+69,Luge,Luge,Luge,Trenós,Doubles,Feminino,Equipe/Dupla,prata,GER
+69,Luge,Luge,Luge,Trenós,Doubles,Feminino,Equipe/Dupla,bronze,AUT
+70,Luge,Luge,Luge,Trenós,Team Relay,Misto,Equipe/Dupla,ouro,GER
+70,Luge,Luge,Luge,Trenós,Team Relay,Misto,Equipe/Dupla,prata,AUT
+70,Luge,Luge,Luge,Trenós,Team Relay,Misto,Equipe/Dupla,bronze,ITA
+71,Skiing,Nordic Combined,Combinado nórdico,Neve,Team,Masculino,Equipe/Dupla,ouro,NOR
+71,Skiing,Nordic Combined,Combinado nórdico,Neve,Team,Masculino,Equipe/Dupla,prata,FIN
+71,Skiing,Nordic Combined,Combinado nórdico,Neve,Team,Masculino,Equipe/Dupla,bronze,AUT
+72,Skiing,Nordic Combined,Combinado nórdico,Neve,Individual,Masculino,Individual,ouro,NOR
+72,Skiing,Nordic Combined,Combinado nórdico,Neve,Individual,Masculino,Individual,prata,AUT
+72,Skiing,Nordic Combined,Combinado nórdico,Neve,Individual,Masculino,Individual,bronze,FIN
+73,Skiing,Nordic Combined,Combinado nórdico,Neve,Sprint,Masculino,Individual,ouro,NOR
+73,Skiing,Nordic Combined,Combinado nórdico,Neve,Sprint,Masculino,Individual,prata,AUT
+73,Skiing,Nordic Combined,Combinado nórdico,Neve,Sprint,Masculino,Individual,bronze,FIN
+74,Skating,Short Track Speed Skating,Patinação de velocidade em pista curta,Patinação,500 m,Masculino,Individual,ouro,CAN
+74,Skating,Short Track Speed Skating,Patinação de velocidade em pista curta,Patinação,500 m,Masculino,Individual,prata,NED
+74,Skating,Short Track Speed Skating,Patinação de velocidade em pista curta,Patinação,500 m,Masculino,Individual,bronze,NED
+75,Skating,Short Track Speed Skating,Patinação de velocidade em pista curta,Patinação,1000 m,Masculino,Individual,ouro,NED
+75,Skating,Short Track Speed Skating,Patinação de velocidade em pista curta,Patinação,1000 m,Masculino,Individual,prata,CHN
+75,Skating,Short Track Speed Skating,Patinação de velocidade em pista curta,Patinação,1000 m,Masculino,Individual,bronze,KOR
+76,Skating,Short Track Speed Skating,Patinação de velocidade em pista curta,Patinação,1500 m,Masculino,Individual,ouro,NED
+76,Skating,Short Track Speed Skating,Patinação de velocidade em pista curta,Patinação,1500 m,Masculino,Individual,prata,KOR
+76,Skating,Short Track Speed Skating,Patinação de velocidade em pista curta,Patinação,1500 m,Masculino,Individual,bronze,LAT
+77,Skating,Short Track Speed Skating,Patinação de velocidade em pista curta,Patinação,Relay,Masculino,Equipe/Dupla,ouro,NED
+77,Skating,Short Track Speed Skating,Patinação de velocidade em pista curta,Patinação,Relay,Masculino,Equipe/Dupla,prata,KOR
+77,Skating,Short Track Speed Skating,Patinação de velocidade em pista curta,Patinação,Relay,Masculino,Equipe/Dupla,bronze,ITA
+78,Skating,Short Track Speed Skating,Patinação de velocidade em pista curta,Patinação,500 m,Feminino,Individual,ouro,NED
+78,Skating,Short Track Speed Skating,Patinação de velocidade em pista curta,Patinação,500 m,Feminino,Individual,prata,ITA
+78,Skating,Short Track Speed Skating,Patinação de velocidade em pista curta,Patinação,500 m,Feminino,Individual,bronze,CAN
+79,Skating,Short Track Speed Skating,Patinação de velocidade em pista curta,Patinação,1000 m,Feminino,Individual,ouro,NED
+79,Skating,Short Track Speed Skating,Patinação de velocidade em pista curta,Patinação,1000 m,Feminino,Individual,prata,CAN
+79,Skating,Short Track Speed Skating,Patinação de velocidade em pista curta,Patinação,1000 m,Feminino,Individual,bronze,KOR
+80,Skating,Short Track Speed Skating,Patinação de velocidade em pista curta,Patinação,1500 m,Feminino,Individual,ouro,KOR
+80,Skating,Short Track Speed Skating,Patinação de velocidade em pista curta,Patinação,1500 m,Feminino,Individual,prata,KOR
+80,Skating,Short Track Speed Skating,Patinação de velocidade em pista curta,Patinação,1500 m,Feminino,Individual,bronze,USA
+81,Skating,Short Track Speed Skating,Patinação de velocidade em pista curta,Patinação,Relay,Feminino,Equipe/Dupla,ouro,KOR
+81,Skating,Short Track Speed Skating,Patinação de velocidade em pista curta,Patinação,Relay,Feminino,Equipe/Dupla,prata,ITA
+81,Skating,Short Track Speed Skating,Patinação de velocidade em pista curta,Patinação,Relay,Feminino,Equipe/Dupla,bronze,CAN
+82,Skating,Short Track Speed Skating,Patinação de velocidade em pista curta,Patinação,Relay,Misto,Equipe/Dupla,ouro,ITA
+82,Skating,Short Track Speed Skating,Patinação de velocidade em pista curta,Patinação,Relay,Misto,Equipe/Dupla,prata,CAN
+82,Skating,Short Track Speed Skating,Patinação de velocidade em pista curta,Patinação,Relay,Misto,Equipe/Dupla,bronze,BEL
+83,Skiing,Ski Jumping,Salto de esqui,Neve,Normal Hill,Masculino,Individual,ouro,GER
+83,Skiing,Ski Jumping,Salto de esqui,Neve,Normal Hill,Masculino,Individual,prata,POL
+83,Skiing,Ski Jumping,Salto de esqui,Neve,Normal Hill,Masculino,Individual,bronze,JPN
+83,Skiing,Ski Jumping,Salto de esqui,Neve,Normal Hill,Masculino,Individual,bronze,SUI
+84,Skiing,Ski Jumping,Salto de esqui,Neve,Large Hill,Masculino,Individual,ouro,SLO
+84,Skiing,Ski Jumping,Salto de esqui,Neve,Large Hill,Masculino,Individual,prata,JPN
+84,Skiing,Ski Jumping,Salto de esqui,Neve,Large Hill,Masculino,Individual,bronze,POL
+85,Skiing,Ski Jumping,Salto de esqui,Neve,Large Hill Team,Masculino,Equipe/Dupla,ouro,AUT
+85,Skiing,Ski Jumping,Salto de esqui,Neve,Large Hill Team,Masculino,Equipe/Dupla,prata,POL
+85,Skiing,Ski Jumping,Salto de esqui,Neve,Large Hill Team,Masculino,Equipe/Dupla,bronze,NOR
+86,Skiing,Ski Jumping,Salto de esqui,Neve,Normal Hill,Feminino,Individual,ouro,NOR
+86,Skiing,Ski Jumping,Salto de esqui,Neve,Normal Hill,Feminino,Individual,prata,SLO
+86,Skiing,Ski Jumping,Salto de esqui,Neve,Normal Hill,Feminino,Individual,bronze,JPN
+87,Skiing,Ski Jumping,Salto de esqui,Neve,Large Hill,Feminino,Individual,ouro,NOR
+87,Skiing,Ski Jumping,Salto de esqui,Neve,Large Hill,Feminino,Individual,prata,NOR
+87,Skiing,Ski Jumping,Salto de esqui,Neve,Large Hill,Feminino,Individual,bronze,SLO
+88,Skiing,Ski Jumping,Salto de esqui,Neve,Normal Hill Team,Misto,Equipe/Dupla,ouro,SLO
+88,Skiing,Ski Jumping,Salto de esqui,Neve,Normal Hill Team,Misto,Equipe/Dupla,prata,NOR
+88,Skiing,Ski Jumping,Salto de esqui,Neve,Normal Hill Team,Misto,Equipe/Dupla,bronze,JPN
+89,Ski Mountaineering,Ski Mountaineering,Esqui de montanha,Neve,Sprint,Masculino,Individual,ouro,ESP
+89,Ski Mountaineering,Ski Mountaineering,Esqui de montanha,Neve,Sprint,Masculino,Individual,prata,AIN
+89,Ski Mountaineering,Ski Mountaineering,Esqui de montanha,Neve,Sprint,Masculino,Individual,bronze,FRA
+90,Ski Mountaineering,Ski Mountaineering,Esqui de montanha,Neve,Sprint,Feminino,Individual,ouro,SUI
+90,Ski Mountaineering,Ski Mountaineering,Esqui de montanha,Neve,Sprint,Feminino,Individual,prata,FRA
+90,Ski Mountaineering,Ski Mountaineering,Esqui de montanha,Neve,Sprint,Feminino,Individual,bronze,ESP
+91,Ski Mountaineering,Ski Mountaineering,Esqui de montanha,Neve,Relay,Misto,Equipe/Dupla,ouro,FRA
+91,Ski Mountaineering,Ski Mountaineering,Esqui de montanha,Neve,Relay,Misto,Equipe/Dupla,prata,SUI
+91,Ski Mountaineering,Ski Mountaineering,Esqui de montanha,Neve,Relay,Misto,Equipe/Dupla,bronze,ESP
+92,Skiing,Snowboarding,Snowboard,Neve,Parallel Giant Slalom,Masculino,Individual,ouro,AUT
+92,Skiing,Snowboarding,Snowboard,Neve,Parallel Giant Slalom,Masculino,Individual,prata,KOR
+92,Skiing,Snowboarding,Snowboard,Neve,Parallel Giant Slalom,Masculino,Individual,bronze,BUL
+93,Skiing,Snowboarding,Snowboard,Neve,Slopestyle,Masculino,Individual,ouro,CHN
+93,Skiing,Snowboarding,Snowboard,Neve,Slopestyle,Masculino,Individual,prata,JPN
+93,Skiing,Snowboarding,Snowboard,Neve,Slopestyle,Masculino,Individual,bronze,USA
+94,Skiing,Snowboarding,Snowboard,Neve,Halfpipe,Masculino,Individual,ouro,JPN
+94,Skiing,Snowboarding,Snowboard,Neve,Halfpipe,Masculino,Individual,prata,AUS
+94,Skiing,Snowboarding,Snowboard,Neve,Halfpipe,Masculino,Individual,bronze,JPN
+95,Skiing,Snowboarding,Snowboard,Neve,Snowboard Cross,Masculino,Individual,ouro,AUT
+95,Skiing,Snowboarding,Snowboard,Neve,Snowboard Cross,Masculino,Individual,prata,CAN
+95,Skiing,Snowboarding,Snowboard,Neve,Snowboard Cross,Masculino,Individual,bronze,AUT
+96,Skiing,Snowboarding,Snowboard,Neve,Big Air,Masculino,Individual,ouro,JPN
+96,Skiing,Snowboarding,Snowboard,Neve,Big Air,Masculino,Individual,prata,JPN
+96,Skiing,Snowboarding,Snowboard,Neve,Big Air,Masculino,Individual,bronze,CHN
+97,Skiing,Snowboarding,Snowboard,Neve,Parallel Giant Slalom,Feminino,Individual,ouro,CZE
+97,Skiing,Snowboarding,Snowboard,Neve,Parallel Giant Slalom,Feminino,Individual,prata,AUT
+97,Skiing,Snowboarding,Snowboard,Neve,Parallel Giant Slalom,Feminino,Individual,bronze,ITA
+98,Skiing,Snowboarding,Snowboard,Neve,Slopestyle,Feminino,Individual,ouro,JPN
+98,Skiing,Snowboarding,Snowboard,Neve,Slopestyle,Feminino,Individual,prata,NZL
+98,Skiing,Snowboarding,Snowboard,Neve,Slopestyle,Feminino,Individual,bronze,JPN
+99,Skiing,Snowboarding,Snowboard,Neve,Halfpipe,Feminino,Individual,ouro,KOR
+99,Skiing,Snowboarding,Snowboard,Neve,Halfpipe,Feminino,Individual,prata,USA
+99,Skiing,Snowboarding,Snowboard,Neve,Halfpipe,Feminino,Individual,bronze,JPN
+100,Skiing,Snowboarding,Snowboard,Neve,Snowboard Cross,Feminino,Individual,ouro,AUS
+100,Skiing,Snowboarding,Snowboard,Neve,Snowboard Cross,Feminino,Individual,prata,CZE
+100,Skiing,Snowboarding,Snowboard,Neve,Snowboard Cross,Feminino,Individual,bronze,ITA
+101,Skiing,Snowboarding,Snowboard,Neve,Big Air,Feminino,Individual,ouro,JPN
+101,Skiing,Snowboarding,Snowboard,Neve,Big Air,Feminino,Individual,prata,NZL
+101,Skiing,Snowboarding,Snowboard,Neve,Big Air,Feminino,Individual,bronze,KOR
+102,Skiing,Snowboarding,Snowboard,Neve,Team Snowboard Cross,Misto,Equipe/Dupla,ouro,GBR
+102,Skiing,Snowboarding,Snowboard,Neve,Team Snowboard Cross,Misto,Equipe/Dupla,prata,ITA
+102,Skiing,Snowboarding,Snowboard,Neve,Team Snowboard Cross,Misto,Equipe/Dupla,bronze,FRA
+103,Skating,Speed Skating,Patinação de velocidade,Patinação,500 m,Masculino,Individual,ouro,USA
+103,Skating,Speed Skating,Patinação de velocidade,Patinação,500 m,Masculino,Individual,prata,NED
+103,Skating,Speed Skating,Patinação de velocidade,Patinação,500 m,Masculino,Individual,bronze,CAN
+104,Skating,Speed Skating,Patinação de velocidade,Patinação,1000 m,Masculino,Individual,ouro,USA
+104,Skating,Speed Skating,Patinação de velocidade,Patinação,1000 m,Masculino,Individual,prata,NED
+104,Skating,Speed Skating,Patinação de velocidade,Patinação,1000 m,Masculino,Individual,bronze,CHN
+105,Skating,Speed Skating,Patinação de velocidade,Patinação,1500 m,Masculino,Individual,ouro,CHN
+105,Skating,Speed Skating,Patinação de velocidade,Patinação,1500 m,Masculino,Individual,prata,USA
+105,Skating,Speed Skating,Patinação de velocidade,Patinação,1500 m,Masculino,Individual,bronze,NED
+106,Skating,Speed Skating,Patinação de velocidade,Patinação,5000 m,Masculino,Individual,ouro,NOR
+106,Skating,Speed Skating,Patinação de velocidade,Patinação,5000 m,Masculino,Individual,prata,CZE
+106,Skating,Speed Skating,Patinação de velocidade,Patinação,5000 m,Masculino,Individual,bronze,ITA
+107,Skating,Speed Skating,Patinação de velocidade,Patinação,10000 m,Masculino,Individual,ouro,CZE
+107,Skating,Speed Skating,Patinação de velocidade,Patinação,10000 m,Masculino,Individual,prata,POL
+107,Skating,Speed Skating,Patinação de velocidade,Patinação,10000 m,Masculino,Individual,bronze,NED
+108,Skating,Speed Skating,Patinação de velocidade,Patinação,Mass Start,Masculino,Individual,ouro,NED
+108,Skating,Speed Skating,Patinação de velocidade,Patinação,Mass Start,Masculino,Individual,prata,DEN
+108,Skating,Speed Skating,Patinação de velocidade,Patinação,Mass Start,Masculino,Individual,bronze,ITA
+109,Skating,Speed Skating,Patinação de velocidade,Patinação,Team Pursuit,Masculino,Equipe/Dupla,ouro,ITA
+109,Skating,Speed Skating,Patinação de velocidade,Patinação,Team Pursuit,Masculino,Equipe/Dupla,prata,USA
+109,Skating,Speed Skating,Patinação de velocidade,Patinação,Team Pursuit,Masculino,Equipe/Dupla,bronze,CHN
+110,Skating,Speed Skating,Patinação de velocidade,Patinação,500 m,Feminino,Individual,ouro,NED
+110,Skating,Speed Skating,Patinação de velocidade,Patinação,500 m,Feminino,Individual,prata,NED
+110,Skating,Speed Skating,Patinação de velocidade,Patinação,500 m,Feminino,Individual,bronze,JPN
+111,Skating,Speed Skating,Patinação de velocidade,Patinação,1000 m,Feminino,Individual,ouro,NED
+111,Skating,Speed Skating,Patinação de velocidade,Patinação,1000 m,Feminino,Individual,prata,NED
+111,Skating,Speed Skating,Patinação de velocidade,Patinação,1000 m,Feminino,Individual,bronze,JPN
+112,Skating,Speed Skating,Patinação de velocidade,Patinação,1500 m,Feminino,Individual,ouro,NED
+112,Skating,Speed Skating,Patinação de velocidade,Patinação,1500 m,Feminino,Individual,prata,NOR
+112,Skating,Speed Skating,Patinação de velocidade,Patinação,1500 m,Feminino,Individual,bronze,CAN
+113,Skating,Speed Skating,Patinação de velocidade,Patinação,3000 m,Feminino,Individual,ouro,ITA
+113,Skating,Speed Skating,Patinação de velocidade,Patinação,3000 m,Feminino,Individual,prata,NOR
+113,Skating,Speed Skating,Patinação de velocidade,Patinação,3000 m,Feminino,Individual,bronze,CAN
+114,Skating,Speed Skating,Patinação de velocidade,Patinação,5000 m,Feminino,Individual,ouro,ITA
+114,Skating,Speed Skating,Patinação de velocidade,Patinação,5000 m,Feminino,Individual,prata,NED
+114,Skating,Speed Skating,Patinação de velocidade,Patinação,5000 m,Feminino,Individual,bronze,NOR
+115,Skating,Speed Skating,Patinação de velocidade,Patinação,Mass Start,Feminino,Individual,ouro,NED
+115,Skating,Speed Skating,Patinação de velocidade,Patinação,Mass Start,Feminino,Individual,prata,CAN
+115,Skating,Speed Skating,Patinação de velocidade,Patinação,Mass Start,Feminino,Individual,bronze,USA
+116,Skating,Speed Skating,Patinação de velocidade,Patinação,Team Pursuit,Feminino,Equipe/Dupla,ouro,CAN
+116,Skating,Speed Skating,Patinação de velocidade,Patinação,Team Pursuit,Feminino,Equipe/Dupla,prata,NED
+116,Skating,Speed Skating,Patinação de velocidade,Patinação,Team Pursuit,Feminino,Equipe/Dupla,bronze,JPN

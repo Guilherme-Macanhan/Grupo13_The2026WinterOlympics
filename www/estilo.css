@@ -1,0 +1,66 @@
+/* estilo do app */
+.navbar { background-color: #1f4e79 !important; border-bottom: 4px solid #D4AF37; }
+.navbar .navbar-brand { color: #ffffff !important; font-weight: 700; letter-spacing: .3px; }
+.navbar .nav-link { color: #dbe7f3 !important; font-weight: 500; }
+.navbar .nav-link:hover { color: #ffffff !important; }
+.navbar .nav-link.active { color: #ffffff !important; border-bottom: 3px solid #D4AF37; }
+.navbar-toggler { background-color: #dbe7f3; }
+body { background-color: #f4f8fb; }
+.card { border: none; box-shadow: 0 1px 4px rgba(31, 78, 121, .12); border-radius: 10px; }
+.card-header { background: #ffffff; color: #1f4e79; font-weight: 600; border-bottom: 2px solid #eef3f8; }
+.bslib-sidebar-layout > .sidebar { background-color: #ffffff; }
+.bslib-value-box .value-box-title { font-size: .85rem; }
+.bslib-value-box .value-box-value { font-size: 1.5rem; }
+.rodape { text-align: center; color: #6b7280; font-size: .8rem; padding: 1rem 0 1.5rem 0; }
+table.dataTable thead th { color: #1f4e79; }
+
+.navbar .nav-link { font-size: .88rem; padding-left: .55rem !important; padding-right: .55rem !important; }
+.navbar .nav-link .fa, .navbar .nav-link svg { margin-right: 4px; }
+
+.hero { background: linear-gradient(120deg, #1f4e79 0%, #2d6a9f 60%, #6fa3d0 100%); color: #fff;
+        border-radius: 14px; padding: 2.2rem 2rem; margin-bottom: 1.2rem; border-bottom: 5px solid #D4AF37; }
+.hero h1 { font-weight: 800; margin-bottom: .4rem; }
+.hero p { font-size: 1.1rem; max-width: 760px; margin-bottom: 0; opacity: .95; }
+
+.secao { color: #1f4e79; font-weight: 700; margin: 1.6rem 0 .8rem 0; padding-bottom: .3rem; border-bottom: 2px solid #D4AF37; display: inline-block; }
+
+.nav-card { background: #fff; border-radius: 12px; padding: 1.1rem 1.2rem; cursor: pointer; height: 100%;
+            box-shadow: 0 1px 4px rgba(31,78,121,.12); border-top: 4px solid #6fa3d0; transition: all .15s ease; }
+.nav-card:hover { transform: translateY(-3px); box-shadow: 0 6px 14px rgba(31,78,121,.22); border-top-color: #D4AF37; }
+.nav-card-icone { font-size: 1.6rem; color: #1f4e79; margin-bottom: .3rem; }
+.nav-card h5 { color: #1f4e79; font-weight: 700; margin-bottom: .3rem; }
+.nav-card p { color: #4b5563; font-size: .92rem; margin-bottom: .5rem; }
+.nav-card-seta { color: #b8860b; font-size: .85rem; font-weight: 600; }
+
+.passos { display: flex; gap: 1rem; flex-wrap: wrap; }
+.passo { flex: 1 1 220px; background: #fff; border-radius: 12px; padding: 1rem 1.2rem; box-shadow: 0 1px 4px rgba(31,78,121,.12); }
+.passo-num { display: inline-block; background: #D4AF37; color: #1f4e79; font-weight: 800; border-radius: 50%;
+             width: 2rem; height: 2rem; line-height: 2rem; text-align: center; margin-bottom: .4rem; }
+
+.cabeca { margin-bottom: .6rem; }
+.cabeca h3 { color: #1f4e79; font-weight: 800; margin-bottom: .1rem; }
+.cabeca .pergunta { color: #4b5563; font-size: 1.05rem; margin-bottom: .4rem; }
+
+.leitura { border-left: 6px solid #D4AF37 !important; background: #fffdf4; }
+.leitura-titulo { color: #8a6d00; font-weight: 700; font-size: .85rem; text-transform: uppercase; letter-spacing: .4px; margin-bottom: .3rem; }
+.leitura-titulo svg { margin-right: 6px; }
+.leitura-corpo { font-size: 1.02rem; line-height: 1.55; }
+
+.como-ler { background: #f4f8fb !important; color: #4b5563; font-size: .88rem; }
+.como-ler svg { margin-right: 6px; color: #1f4e79; }
+.ajuda { color: #6fa3d0; }
+.atalhos { margin: .6rem 0 .2rem 0; }
+.atalhos small { display: block; color: #6b7280; margin-bottom: .3rem; }
+.atalhos .btn { margin: 0 .25rem .3rem 0; }
+.tecnico { font-size: .88rem; color: #6b7280; border-top: 1px dashed #d5dde6; padding-top: .5rem; }
+.accordion-button { color: #1f4e79 !important; font-weight: 600; }
+.accordion { margin-bottom: 1rem; }
+.etiqueta-sim { background: #fdecea; color: #b03a2e; border-radius: 6px; padding: 0 .4rem; font-weight: 600; }
+.etiqueta-nao { background: #e8f1f9; color: #1f4e79; border-radius: 6px; padding: 0 .4rem; font-weight: 600; }
+
+/* menu de cima */
+html body nav.navbar.navbar-default, html body nav.navbar.navbar-inverse { background-color: #1f4e79 !important; border-bottom: 4px solid #D4AF37 !important; }
+html body nav.navbar .navbar-brand { font-size: .95rem; margin-right: .6rem; white-space: nowrap; }
+html body nav.navbar .nav-link { font-size: .78rem !important; padding-left: .3rem !important; padding-right: .3rem !important; white-space: nowrap; }
+html body nav.navbar .nav-link svg { margin-right: 3px; height: .9em; }
+html body nav.navbar .navbar-nav { flex-wrap: wrap; row-gap: 0; }
