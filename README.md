@@ -17,7 +17,7 @@ The 2026 Winter Olympics (TidyTuesday 2026, semana 6, 10/02/2026)
 ## Links
 
 - Aplicativo Shiny: https://macanhan.shinyapps.io/olimpiadas-inverno-2026/
-- Vídeo de apresentação: ....
+- Vídeo de apresentação: https://youtu.be/F5H7GzUfTAc
 - Relatório: `relatorio/relatorio.html`
 
 ## Sobre o projeto
